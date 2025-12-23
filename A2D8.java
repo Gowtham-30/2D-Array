@@ -1,0 +1,18 @@
+package Arrays.Arrays2D;
+import java.util.Scanner;
+class A2D8 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r = sc.nextInt();
+        int c = sc.nextInt();
+        int[][] mat = new int[r][c];
+        int min = Integer.MAX_VALUE;
+        for (int i = 0; i < r; i++)
+            for (int j = 0; j < c; j++) {
+                mat[i][j] = sc.nextInt();
+                if (mat[i][j] < min)
+                    min = mat[i][j];
+            }
+        System.out.println("Minimum = " + min);
+    }
+}

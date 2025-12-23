@@ -1,0 +1,22 @@
+package Arrays.Arrays2D;
+import java.util.Scanner;
+
+class A2D1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter rows and columns: ");
+        int r = sc.nextInt();
+        int c = sc.nextInt();
+        int[][] mat = new int[r][c];
+        System.out.println("Enter matrix elements:");
+        for (int i = 0; i < r; i++)
+            for (int j = 0; j < c; j++)
+                mat[i][j] = sc.nextInt();
+        System.out.println("Matrix:");
+        for (int i = 0; i < r; i++) {
+            for (int j = 0; j < c; j++)
+                System.out.print(mat[i][j] + " ");
+            System.out.println();
+        }
+    }
+}
